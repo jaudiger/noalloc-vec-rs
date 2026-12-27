@@ -938,7 +938,7 @@ mod tests {
         let mut vec = Vec::<u8, 1>::new();
         let _ = vec.push(1);
 
-        assert_eq!(Some(&mut 1), vec.get_mut(0));
+        assert_eq!(Some(&mut 1), vec.first_mut());
         assert_eq!(1, vec.len());
         assert_eq!(None, vec.get_mut(1));
     }
